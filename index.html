@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Thiệp 20/10 — Chúc mừng Ngày Phụ nữ Việt Nam</title>
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg1:#fff0f6;
+    --bg2:#fff7fb;
+    --accent:#ff5e98;
+    --text-main:#b93e7e;
+    --text-sub:#d5588c;
+    --highlight:#ff93b9;
+    --card-bg:rgba(255,255,255,0.93);
+  }
+
+  html,body{
+    height:100%;margin:0;font-family:'Quicksand',sans-serif;
+    display:flex;align-items:center;justify-content:center;
+    background: radial-gradient(circle at 10% 10%, rgba(255,230,245,0.6), transparent 15%),
+                linear-gradient(135deg,var(--bg1),var(--bg2));
+    overflow:hidden;
+  }
+
+  .card-wrap{
+    width:95%;
+    max-width:780px;
+    padding:18px;
+    box-sizing:border-box;
+  }
+
+  .card{
+    position:relative;
+    width:100%;
+    border-radius:26px;
+    padding:42px 30px 52px;
+    background:var(--card-bg);
+    box-shadow:0 18px 50px rgba(255,90,140,0.15);
+    backdrop-filter:blur(6px);
+    overflow:hidden;
+  }
+
+  /* Light pastel background effects inside card */
+  .page-spark{
+    position:absolute;
+    inset:0;
+    z-index:0;
+    background-image:
+      radial-gradient(circle at 20% 10%, rgba(255,210,235,0.12), transparent 8%),
+      radial-gradient(circle at 80% 80%, rgba(255,230,245,0.12), transparent 10%);
+    mix-blend-mode: screen;
+  }
+
+  /* Titles */
+  .title{
+    font-family:'Great Vibes',cursive;
+    text-align:center;
+    color:var(--accent);
+    font-size:52px;
+    margin:0 0 12px;
+    text-shadow:0 3px 12px rgba(255,100,160,0.15);
+    line-height:1.1;
+  }
+
+  .subtitle{
+    color:var(--text-sub);
+    text-align:center;
+    margin-bottom:22px;
+    font-weight:600;
+    font-size:18px;
+  }
+
+  .message-box{
+    position:relative;
+    z-index:2;
+    margin:10px auto 0;
+    max-width:600px;
+    background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(255,255,255,0.83));
+    border-radius:20px;
+    padding:32px 26px;
+    border:1px solid rgba(255,110,150,0.1);
+    box-shadow:0 8px 35px rgba(200,100,140,0.06);
+    text-align:center;
+  }
+
+  .message-box p{
+    margin:0;
+    color:var(--text-main);
+    line-height:1.9;
+    font-size:19px;
+  }
+
+  .credit{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    margin-top:20px;
+    color:#c86b96;
+    font-size:14px;
+    font-weight:500;
+  }
+
+  /* Effects layer */
+  .fx-layer{
+    position:absolute;
+    inset:0;
+    z-index:1;
+    pointer-events:none;
+    overflow:hidden;
+    border-radius:26px;
+  }
+  .fx-item{position:absolute;opacity:0.95;will-change:transform,opacity;}
+
+  /* Keyframes */
+  @keyframes heartFloat{
+    0%{transform:translateY(10vh) scale(.7);opacity:0}
+    10%{opacity:1}
+    100%{transform:translateY(-40vh) scale(1.05);opacity:0}
+  }
+  @keyframes petalFall{
+    0%{transform:translateY(-10vh) rotate(0deg);opacity:0}
+    15%{opacity:1}
+    100%{transform:translateY(90vh) rotate(360deg);opacity:0}
+  }
+  @keyframes butterflyFlight{
+    0%{transform:translate(0,0) rotate(0deg) scale(.9);opacity:0}
+    10%{opacity:1}
+    50%{transform:translate(40px,-90px) rotate(8deg) scale(1)}
+    100%{transform:translate(120px,-220px) rotate(18deg) scale(0.95);opacity:0}
+  }
+
+  /* Responsive */
+  @media (max-width:450px){
+    .card{padding:36px 22px 46px}
+    .title{font-size:42px}
+    .message-box p{font-size:16.5px}
+  }
+</style>
+</head>
+<body>
+<div class="card-wrap">
+  <div class="card" id="card">
+    <div class="page-spark"></div>
+    <div class="fx-layer" id="fxLayer"></div>
+
+    <div style="position:relative;z-index:3">
+      <div class="title">Chúc Mừng<br>Ngày Phụ Nữ Việt Nam 20-10</div>
+      <div class="subtitle">Gửi đến những bông hoa xinh đẹp của lớp chúng ta 🌸</div>
+
+      <div class="message-box">
+        <p>
+          Gửi đến những bông hoa tươi tắn nhất của lớp chúng ta 🌷<br><br>
+          Chúc các bạn nữ luôn <span style="color:#ff69b4;font-weight:600;">xinh đẹp</span>, 
+          <span style="color:#b14b9c;font-weight:600;">tự tin</span>, 
+          <span style="color:#ff8fa3;font-weight:600;">học giỏi</span> và tràn đầy <span style="color:#ffb6c1;font-weight:600;">niềm vui</span>.<br><br>
+          Mong rằng 20-10 này sẽ thật <span style="color:#ff7ab3;font-weight:600;">ngọt ngào</span>, 
+          nhiều <span style="color:#d8589b;font-weight:600;">tiếng cười</span> và 
+          <span style="color:#f080b5;font-weight:600;">kỷ niệm đáng nhớ</span> 💖✨
+        </p>
+      </div>
+
+      <div class="credit">— Tập thể lớp thân gửi 💐 —</div>
+    </div>
+  </div>
+</div>
+
+<script>
+const fxLayer = document.getElementById('fxLayer');
+function rand(min,max){return min+Math.random()*(max-min);}
+
+function spawnHeart(){
+  const d=document.createElement('div');
+  d.className='fx-item';d.innerText='💖';
+  d.style.fontSize=rand(14,28)+'px';
+  d.style.left=rand(6,86)+'%';
+  d.style.top=rand(58,88)+'%';
+  const dur=rand(4.2,6.5);
+  d.style.animation=`heartFloat ${dur}s linear forwards`;
+  fxLayer.appendChild(d);
+  setTimeout(()=>d.remove(),(dur+0.3)*1000);
+}
+
+function spawnPetal(){
+  const e=document.createElement('div');
+  e.className='fx-item';
+  const petals=['🌸','🌺','🌼','🌷'];
+  e.innerText=petals[Math.floor(Math.random()*petals.length)];
+  e.style.fontSize=rand(14,30)+'px';
+  e.style.left=rand(4,92)+'%';
+  e.style.top=rand(-8,6)+'%';
+  const dur=rand(6.5,10);
+  e.style.animation=`petalFall ${dur}s linear forwards`;
+  fxLayer.appendChild(e);
+  setTimeout(()=>e.remove(),(dur+0.3)*1000);
+}
+
+function spawnButterfly(){
+  const b=document.createElement('div');
+  b.className='fx-item';b.innerText='🦋';
+  b.style.fontSize=rand(16,30)+'px';
+  b.style.left=rand(6,76)+'%';
+  b.style.top=rand(62,88)+'%';
+  const dur=rand(6.5,9.5);
+  b.style.animation=`butterflyFlight ${dur}s cubic-bezier(.2,.9,.28,1) forwards`;
+  fxLayer.appendChild(b);
+  setTimeout(()=>b.remove(),(dur+0.3)*1000);
+}
+
+setInterval(spawnPetal,1200);
+setInterval(spawnHeart,1500);
+setInterval(spawnButterfly,2800);
+</script>
+</body>
+</html>
